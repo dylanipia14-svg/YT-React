@@ -1,0 +1,62 @@
+
+:root{
+
+  -- azul-oscuro: #1b3a6b;
+  -- azul-claro: #2f8fd0;
+  -- azul-footer: #13294b;
+  -- amarillo: #f7c52b;
+  -- fondo: #f3f5f6;
+  -- texto: #2b2b2b;
+  -- gris: #555555; 
+  -- blanco: #ffffff;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+img{
+  max-width: 100%;
+  display: block;
+}
+#root{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.main{
+  flex:1;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px
+}
+.boton{
+  display: inline-block;
+  background: var(--amarillo);
+  color:var(--azul-oscuro);
+  font-weight: 700;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;  
+}
+.boton:hover{
+  filter: brightness(0.93);
+}
+.titulo-seccion{
+  color: var(--azul-oscuro);
+  margin-bottom:15px;
+}
+.tarjeta{
+  background: var(--azul-oscuro);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  padding: 16px;
+}
