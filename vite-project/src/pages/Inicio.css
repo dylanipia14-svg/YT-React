@@ -1,44 +1,51 @@
-.banner{
-    position: relative;
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 20px;
+.banner {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
 }
-.banner-imagen{
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-}
-.banner-texto{
-    position:absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    padding: 20px;
-    background: rgba(10, 25, 50, 0.8);
-    color: var(--blanco);
-}
-.banner-texto h2{
-margin-bottom: 6px;
-}
-.banner-texto p{
-    margin-bottom: 12px;
-    font-size: 0.9rem;
-}
-.razones{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 15px;
-}
-.razon{
-    border-top:3 px solid var(--amarillo);
-}
-.razon h3{
-   font-size: 1rem;
-   margin-bottom:4px;
 
+.banner-imagen {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
 }
-.razon p{
-    font-size: 0.85rem;
-    color: var(--gris);
+
+.banner-texto {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20px;
+  background: rgba(10, 25, 50, 0.8);
+  color: var(--blanco);
+}
+
+.banner-texto h2 {
+  margin-bottom: 6px;
+}
+
+.banner-texto p {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.razones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.razon {
+  border-top: 3px solid var(--amarillo);
+}
+
+.razon h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.razon p {
+  font-size: 0.85rem;
+  color: var(--gris);
 }

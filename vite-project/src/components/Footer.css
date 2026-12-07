@@ -1,0 +1,20 @@
+.footer{
+  background: var(--azul-footer);
+  color: var(--blanco);
+}
+
+.footer-contenido {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  font-size: 0.85rem;
+}
+
+.footer-titulo {
+  color: var(--amarillo);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}

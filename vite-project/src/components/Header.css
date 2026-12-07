@@ -1,0 +1,25 @@
+.header{
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+}
+.header-contenido{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.header-logo{
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+
+}
+.header-titulo{
+   font-size: 1.4rem;
+}
+.header-lema{
+    font-size: 0.85rem;
+    color: var(--amarillo);   
+}

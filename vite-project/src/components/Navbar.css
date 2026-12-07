@@ -1,0 +1,22 @@
+.navbar {
+  background: var(--azul-claro);
+}
+.navbar-lista {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.navbar-enlace {
+  display: block;
+  padding: 12px 16px;
+  color: var(--blanco);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.navbar-enlace:hover,
+.navbar-enlace.active {
+  background: var(--azul-oscuro);
+  color: var(--amarillo);
+}
