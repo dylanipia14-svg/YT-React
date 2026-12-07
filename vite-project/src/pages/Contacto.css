@@ -1,0 +1,37 @@
+.contacto {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 25px;
+     align-items: start;
+}
+.contacto-imagen {
+     border-radius: 8px;
+     margin-bottom: 12px;
+}
+.contacto-texto {
+     font-size: 0.85rem;
+}
+
+.formulario label {
+     display: block;
+     font-size: 0.85rem;
+     margin-bottom: 4px;
+}
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cfd4dc;
+    border-radius: 4px;
+    font-family: inherit;
+    margin-bottom: 12px;
+}
+.formulario .boton {
+    width: 100%;
+}
+@media (max-width: 700px) {
+  .contacto {
+     grid-template-columns: 1fr;
+  }
+}

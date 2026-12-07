@@ -1,0 +1,40 @@
+.proceso{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.proceso-imagen{
+    border-radius: 8px;
+}
+.proceso-pasos {
+    padding-left: 20px;
+    font-size: 0.9rem;
+}
+.proceso-pasos li{
+    margin-bottom: 6px;
+}
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--blanco);
+    font-size: 0.85rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+.tabla th {
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: left;
+    padding: 10px;
+}
+
+.tabla td {
+    padding: 10px;
+    border-bottom: 1px solid #e3e6ec;
+}
+@media (max-width: 700px) {
+    .proceso {
+     grid-template-columns: 1fr;
+   }
+ }

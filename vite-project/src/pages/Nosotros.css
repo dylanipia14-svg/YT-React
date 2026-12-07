@@ -1,0 +1,32 @@
+.historia{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.historia-imagen{
+border-radius: 8px;
+}   
+.pilares{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+.pilar h3{
+    color: var(--azul-claro);
+    margin-bottom: 6px;
+}
+.pilar p,
+.pilar li{
+    font-size: 0.9rem;
+}
+.pilar ul{
+    padding-left: 18px;
+    @media (max-width: 700px){
+        .historia{
+            grid-template-columns: 1fr;
+        }
+    }
+
+}
