@@ -1,14 +1,12 @@
-
 :root{
-
-  -- azul-oscuro: #1b3a6b;
-  -- azul-claro: #2f8fd0;
-  -- azul-footer: #13294b;
-  -- amarillo: #f7c52b;
-  -- fondo: #f3f5f6;
-  -- texto: #2b2b2b;
-  -- gris: #555555; 
-  -- blanco: #ffffff;
+  --azul-oscuro: #1b3a6b;
+  --azul-claro: #2f8fd0;
+  --azul-footer: #13294b;
+  --amarillo: #f7c52b;
+  --fondo: #f3f5f6;
+  --texto: #2b2b2b;
+  --gris: #555555; 
+  --blanco: #ffffff;
 }
 *{
   margin: 0;
